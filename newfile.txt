@@ -1,1 +1,2 @@
-sdfghjkertghjkl
+name:keerthana
+class:I bsc csda
